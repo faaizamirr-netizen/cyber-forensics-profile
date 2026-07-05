@@ -2,7 +2,7 @@
 ## BS Cyber Forensics and Security | Air University Islamabad
 
 
-### Technical Expertise
+### **Technical Expertise**
 
 **Programming**
 * C++, Python, HTML, CSS
@@ -20,6 +20,7 @@
 
 **Core Concepts**
 * Cryptography, Incident Response, OOP, Computer Networks
+
 
 
 
