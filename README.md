@@ -24,4 +24,4 @@
 
 
 
-####📍 Islamabad, Pakistan
+📍 Islamabad, Pakistan
